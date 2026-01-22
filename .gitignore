@@ -1,0 +1,11 @@
+# Helm
+charts/
+*.tgz
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
